@@ -1,0 +1,81 @@
+{
+  "deployment_id": "R_02_LowU_P90_100__HighU_P50_60",
+  "scheme": "R_Interval",
+  "candidate_config_id": "LowU_P90_100__HighU_P50_60",
+  "prepared_date": "2026-12-10",
+  "workbook_filename": "R_Interval_Candidates_LowU_P90_100_HighU_P50_60.xlsx",
+  "workbook_sha256": "0456f271a5a56b89e08637ba31b4312f71b94ee2d756aa5d5d4ece14a9ba1028",
+  "sheets": [
+    "Normal",
+    "LowUnexpectedness",
+    "HighUnexpectedness"
+  ],
+  "columns": {
+    "Normal": [
+      "Article ID",
+      "Primary Topic",
+      "Cross-Topic",
+      "Title",
+      "Article Text",
+      "R_Politics",
+      "R_Entertainment",
+      "R_Technology",
+      "R_Sports"
+    ],
+    "LowUnexpectedness": [
+      "Article ID",
+      "Primary Topic",
+      "Cross-Topic",
+      "Title",
+      "Article Text",
+      "R_Politics",
+      "R_Entertainment",
+      "R_Technology",
+      "R_Sports"
+    ],
+    "HighUnexpectedness": [
+      "Article ID",
+      "Primary Topic",
+      "Cross-Topic",
+      "Title",
+      "Article Text",
+      "R_Politics",
+      "R_Entertainment",
+      "R_Technology",
+      "R_Sports"
+    ]
+  },
+  "counts": {
+    "Normal": 80,
+    "LowUnexpectedness": 180,
+    "HighUnexpectedness": 180
+  },
+  "offline_selection": {
+    "low_unexpectedness_percentile": {
+      "minimum": 90,
+      "maximum": 100,
+      "include_minimum": true,
+      "include_maximum": true
+    },
+    "high_unexpectedness_percentile": {
+      "minimum": 50,
+      "maximum": 60,
+      "include_minimum": true,
+      "include_maximum": false
+    },
+    "independent_raw_r_floor": null
+  },
+  "selection_method": "sha256_order_without_replacement_v1",
+  "source_scored_workbook_project_path": "03_Experiment_Materials/05_News_Material_Pool/R_Interval/News_Pool_Compressed_1880_R_Scores_v2.xlsx",
+  "source_scored_workbook_sha256": "09e850a0d29202d840bf9edb1b227c5b765c18d4778666e14998ca83e9c7050d",
+  "source_scored_worksheet": "News Articles",
+  "reused_normal_low_candidate_project_path": "04_Experiment_Implementation/01_Railway_Deployments/01_R_Interval/R_01_E_P70_80__C_P90_100/R_Interval_Candidates_LowU_P90_100_HighU_P70_80.xlsx",
+  "reused_normal_low_workbook_sha256": "6362c4d044a8ab040feeaee9d076c6de9bce50af0e9ecc35f4f57d8d907c4ca7",
+  "percentile_definition": "p = 100 * (average ascending rank - 0.5) / n; average ranks are used for ties.",
+  "percentile_reference": "Existing R_A values within each strict Primary Topic B / Cross-Topic A pool; A and B differ.",
+  "reference_rows_per_profile": 150,
+  "target_candidates_per_level_per_profile": 15,
+  "event_review_completed": false,
+  "perceptual_validation_completed": false,
+  "note": "Normal and LowUnexpectedness preserve all R_01 cell values and row order. HighUnexpectedness was selected offline from the existing scored source at 50 <= p < 60 and retains source row order. No article text, ID, topic or score was edited, and no new scoring was performed. Source paths are provenance only; runtime reads only this package. The 440 candidates remain editable. Intervals require pretest calibration; event review and perceptual validation remain incomplete."
+}
